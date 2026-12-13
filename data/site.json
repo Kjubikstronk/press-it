@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T09:38:45.351Z",
+  "generated": "2026-12-13T04:30:59.249Z",
   "artist": {
     "name": "TAEMIN",
     "hangul": "태민",
@@ -627,6 +627,13 @@
   ],
   "videos": [
     {
+      "id": "bKkvJMsawE8",
+      "title": "‘LiMiNaL’ in Europe & Asia behind 🎬",
+      "date": "2026-12-13",
+      "url": "https://www.youtube.com/watch?v=bKkvJMsawE8",
+      "thumb": "https://i3.ytimg.com/vi/bKkvJMsawE8/hqdefault.jpg"
+    },
+    {
       "id": "FkL9ea-ZQ4A",
       "title": "‘LiMiNaL’ on Stage 🎤 : from Istanbul to Tbilisi",
       "date": "2026-12-12",
@@ -723,13 +730,6 @@
       "date": "2026-10-24",
       "url": "https://www.youtube.com/watch?v=qZav7QXXCzw",
       "thumb": "https://i2.ytimg.com/vi/qZav7QXXCzw/hqdefault.jpg"
-    },
-    {
-      "id": "1RYJonc_IlI",
-      "title": "TAEMIN (태민) - 'PARASITE' (Official Audio)",
-      "date": "2026-10-24",
-      "url": "https://www.youtube.com/watch?v=1RYJonc_IlI",
-      "thumb": "https://i2.ytimg.com/vi/1RYJonc_IlI/hqdefault.jpg"
     }
   ],
   "news": [
@@ -738,6 +738,12 @@
       "outlet": "TicketNews",
       "date": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTnVjdUJ5SnFJNGRWeE5ZX1NJWmdtbXE1M0Yta0gwQWQ5T3VzcTJwUl9YWUdPSXFJQmZ6UWJscFBTTjd5am1XWGM1cDZoeXpXRWIydnM3Um9ybUxucTA4Sm1PdUhKTG5YNGlDWTl1bXNOUmdHVzFDMjZDVHNFRmlZaFR6VXlEeE5tbUhzMVV4Zw?oc=5"
+    },
+    {
+      "title": "261209 4K Deja Vu by TAEMIN (LiMiNaL World tour @ Tbilisi, Georgia)",
+      "outlet": "Howl.Link",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1OS2lyOXNkWGpMaFFLazNhQXZXZm9EckNuM0pOYWIxR2dmZ09TRFY2VHZHQWFDcnV3Rl9V?oc=5"
     },
     {
       "title": "Taemin Chicago tickets on sale at Wintrust Arena",
@@ -824,12 +830,6 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IMWNqSzBYakRGMDV4TG1FZVhaOGNSRFM2S18xNXBFTGlVUzZKcjlidE5FaDdBZURJblRtSUE5NzVGZnZBcktnYXpUbUZ4V0lKdGtSUGlNWkRZM25IV0YyV0Z6Szd3UmowV0NhRXVR?oc=5"
     },
     {
-      "title": "From K-pop to community, Ian Eastwood reconnects with Korea's dance scene",
-      "outlet": "The Korea Herald",
-      "date": "2026-10-24",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HTkdMTlBKSkFwczNEaGVrcm9rZHNCdk1zN19rcDBsMTU1Mm5CRDY5Mlg4ekxHRE81R2JuX3p3a1YzYVNOMVlrdndVX3o5WVRUZFhETEkyQQ?oc=5"
-    },
-    {
       "title": "Taemin Meets Son Heung-min at LAFC Match",
       "outlet": "조선일보",
       "date": "2026-10-16",
@@ -846,12 +846,6 @@
       "outlet": "Korea JoongAng Daily",
       "date": "2026-10-13",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNejNLaFg5bkVjTDgwbGRSU0pyaDg4Q0JFVFRkR0R0TE1wdEZMOGZnTDlMWHdLRHZZVklMb1pQX2VkYm5FUjk1b2JCbUdlN25vSXFoMFJpb003bFhNbFF4Yk1MVGUySm1paldXM3JyNy1HbXNqaG5qMTk3RnprcXpLQjdLMUJsMDBmUUp3T0ZEVjVnMzVPdXk3ejBJNEN5QVQzbHBhZ001TGVxVGE2OGlCTkxuOGJHOFI1Q3JxRmhfVFlQMHZXaGhsWGVrOWZVUVFqVzBpejZhTjFyUGhyWHZ0OHRn?oc=5"
-    },
-    {
-      "title": "Sharon Cuneta fangirls over Heart Evangelista's interaction with SHINee's Taemin",
-      "outlet": "GMA Network",
-      "date": "2026-10-11",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObk1ERDlKZFIxVEUzVTNUTmlpZkF4NHhfbEZPNHRkUFFjUms1RzlBeVp3RzhlbmpLbkJjUjJwb3QzWVRhM2hPV21RcGY1d0Q5bVRTTWhmcjdZRW5VZmFWWFZBNzNBcHVSME5SUmo0WGJ5NWFuczVadkxBZ3pNSG9zX1pZZ1VodWl2NFZDVzdodHZ1MEdsUXlRaVc2SXg2aFNRWnNxTkw1bWtIbkFuOTdFTkxNOGtxMTVVb3h6aVNHOEdzVUhFRDdSa044OXB0MkZWdUFlZnh3?oc=5"
     },
     {
       "title": "SHINee’s Taemin postpones North American tour over US visa issues",
@@ -876,6 +870,12 @@
       "outlet": "Billboard",
       "date": "2026-09-30",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGpJNVA0X29CRTQ2azZhVXZZR2puVTVFMVdEbEFNc3lXRDRFRjFsenlOSy1hUDZvVndwSGFfMERJNEY1UnA2SFk2MG9zb1VUMWtwTGlBZWRyVV9nVm1XX25kMVpPRllZdS1QVy01Qm8xUEZxMy1QenVKUV9GdnlJckJmODZmYW9UWXhLazNFc2o2YnJYUnRsTmJJYzZGM2g2?oc=5"
+    },
+    {
+      "title": "SHINee’s Taemin postpones US tour over visa issues",
+      "outlet": "The Straits Times",
+      "date": "2026-09-29",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSXlVeE1FWmxNQjhISEVHS2lSZDNhV2xQcEQ3MEkyYUt3QUg2UlYtS3RZQjlKYktqUlI4c09OY2FkTGJ4RmVMOEJvaW1PYTFpdnVVN0UzWENXU1hNWVVjT0h2ZC03NGVVVVlmSmIwaFZBeDMzZEQ3YkhUeEFDSUdnZ0s4aF9jalY3MkNkOTVHYVJEYUZ6eU4tTGUyM2swQQ?oc=5"
     }
   ],
   "bio": {
@@ -988,6 +988,12 @@
   },
   "tourNews": [
     {
+      "title": "Taemin Postpones North American Tour as U.S. Visa Delays Hit Production Crew",
+      "outlet": "TicketNews",
+      "date": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcy1VZ3p0ekVsV3I4UzNldmg0QjhUcUwwRS1ydVVMSm9OMVZiUHpoTkVlV0x2NDhFQ0RmenlBcGlUSlRXeGU4dnBxeTMwU0lFak1BUlF5S3l1U2VqbVRaZGNrYWJqV011WW5veDdzWHpSSmlnaVhhbTE3aFdkc3dtZEY0M1hNeGJTSXJNRGo4Q2UzY0p6UVRqTjFTYV9NUE9fVmd0WU5lTUVpOWlPZ2dpeQ?oc=5"
+    },
+    {
       "title": "Henry Lau Cancels North American Tour Over Production, Logistics Issues",
       "outlet": "TicketNews",
       "date": "2026-12-11",
@@ -998,12 +1004,6 @@
       "outlet": "TicketNews",
       "date": "2026-12-11",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYU1DTHRJX0VpVEE4NDdXYTlaZGpQNThJN29BMXZHNXl4V0N0UG1hcjJWc3pHMlJmUkc0S1ZsS1p5LXVMd0RMcEJRNTZwTkg1a3d2Rmd4N2poVG5DRC1aRnFGdEVhaTFoTk5PZllCTkpaWWxzM0FSRTJaQjdoODBiX0tCcTZpNU1RQXZyeHl1YnpRcjJp?oc=5"
-    },
-    {
-      "title": "Taemin Postpones North American Tour as U.S. Visa Delays Hit Production Crew",
-      "outlet": "TicketNews",
-      "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcy1VZ3p0ekVsV3I4UzNldmg0QjhUcUwwRS1ydVVMSm9OMVZiUHpoTkVlV0x2NDhFQ0RmenlBcGlUSlRXeGU4dnBxeTMwU0lFak1BUlF5S3l1U2VqbVRaZGNrYWJqV011WW5veDdzWHpSSmlnaVhhbTE3aFdkc3dtZEY0M1hNeGJTSXJNRGo4Q2UzY0p6UVRqTjFTYV9NUE9fVmd0WU5lTUVpOWlPZ2dpeQ?oc=5"
     },
     {
       "title": "Taemin Chicago tickets on sale at Wintrust Arena",
@@ -1018,10 +1018,10 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTnVjdUJ5SnFJNGRWeE5ZX1NJWmdtbXE1M0Yta0gwQWQ5T3VzcTJwUl9YWUdPSXFJQmZ6UWJscFBTTjd5am1XWGM1cDZoeXpXRWIydnM3Um9ybUxucTA4Sm1PdUhKTG5YNGlDWTl1bXNOUmdHVzFDMjZDVHNFRmlZaFR6VXlEeE5tbUhzMVV4Zw?oc=5"
     },
     {
-      "title": "Taemin World Tour 2024-25 Encore in Japan (Video 2025) - Videos",
-      "outlet": "IMDb",
+      "title": "261209 4K Deja Vu by TAEMIN (LiMiNaL World tour @ Tbilisi, Georgia)",
+      "outlet": "Howl.Link",
       "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlSndCeWFYbzZCbEZWZE54NklwOEpkRWg0VXZFM2ZXZ0RxV05vcTZnbmlRSnN0Y0hvSGctRzhrME5ZbFE0RDZWbTFtR1VYTzE5RGhvVkJoemo4aXZ2eW9RVEU0RnNhS1J1dmtxVjVaQW1senVN?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1OS2lyOXNkWGpMaFFLazNhQXZXZm9EckNuM0pOYWIxR2dmZ09TRFY2VHZHQWFDcnV3Rl9V?oc=5"
     }
   ],
   "worldTour": {

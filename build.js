@@ -36,6 +36,7 @@ const LEG_BY_COUNTRY = {
   'Korea': 'Asia', 'South Korea': 'Asia', 'Japan': 'Asia', 'Taiwan': 'Asia',
   'Hong Kong': 'Asia', 'Singapore': 'Asia', 'Thailand': 'Asia',
   'Philippines': 'Asia', 'Indonesia': 'Asia', 'Malaysia': 'Asia', 'Macau': 'Asia',
+  'Vietnam': 'Asia', 'India': 'Asia', 'China': 'Asia',
   'U.S.A': 'North America', 'U.S.A.': 'North America', 'USA': 'North America',
   'US': 'North America', 'Canada': 'North America',
   'Mexico': 'Latin America', 'Chile': 'Latin America', 'Peru': 'Latin America',
@@ -45,10 +46,24 @@ const LEG_BY_COUNTRY = {
   'United Kingdom': 'Europe', 'Netherlands': 'Europe', 'Spain': 'Europe',
   'Italy': 'Europe', 'Poland': 'Europe', 'Sweden': 'Europe',
   'Belgium': 'Europe', 'Portugal': 'Europe', 'Switzerland': 'Europe',
+  'Turkey': 'Europe', 'Finland': 'Europe', 'Austria': 'Europe',
+  'Denmark': 'Europe', 'Norway': 'Europe', 'Ireland': 'Europe',
+  'Czechia': 'Europe', 'Czech Republic': 'Europe', 'Hungary': 'Europe',
+  /* Istanbul and Helsinki are routed inside the European run — 27 Nov and
+     1 Dec, between Amsterdam and Madrid — so the tour treats both as Europe
+     whatever an atlas says about Turkey. */
+  'Kazakhstan': 'Central Asia', 'Georgia': 'Central Asia',
+  'Uzbekistan': 'Central Asia', 'Azerbaijan': 'Central Asia',
+  'Armenia': 'Central Asia',
   'Australia': 'Oceania', 'New Zealand': 'Oceania',
 };
 
-const LEG_ORDER = ['Asia', 'North America', 'Latin America', 'Europe', 'Oceania', 'More'];
+/* Leg order follows taemintour.com's own filter buttons, which is where the
+   leg names come from in the first place. "More" stays last as the net for a
+   country nobody has mapped yet: it is better to show a stop in the wrong
+   group than to drop it, and buildWorldTour() names the country in the build
+   log when it lands there. */
+const LEG_ORDER = ['Asia', 'Latin America', 'Europe', 'Central Asia', 'Oceania', 'North America', 'More'];
 
 const UA = 'PressIt-Fanpage/1.0 (+https://github.com/) static-site-builder';
 
@@ -350,13 +365,19 @@ async function tourStops() {
 
       const link = c.match(/<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/);
       const pill = pick(c, /<span class="shrink-0[^"]*">([\s\S]*?)<\/span>/);
+      /* A stop with several ticket vendors renders its status as a dropdown
+         button instead of a link — Singapore is the first. The menu items
+         are built client-side, so there is no URL to take from the HTML,
+         but the status is right there and matters more: without this the
+         row fell through to "Coming soon" on a show that was on sale. */
+      const menu = pick(c, /<button[^>]*class="shrink-0[^"]*"[^>]*>([\s\S]*?)<\/button>/);
 
       return {
         ...stopDate(pick(c, /<span class="text-sm font-medium[^"]*">([\s\S]*?)<\/span>/)),
         city,
         country,
         venue: pick(c, /<span class="text-sm text-white\/55[^"]*">([\s\S]*?)<\/span>/),
-        status: link ? text(link[2]) : pill,
+        status: link ? text(link[2]) : (pill || menu),
         url: link ? link[1] : null,
       };
     })
@@ -432,7 +453,14 @@ function buildWorldTour(curatedWt, stops) {
 function mergeTourDates(curatedTour, stops) {
   const dated = stops.filter((s) => s.date);
   const onSale = dated.filter((s) => /on sale/i.test(s.status || ''));
-  const waiting = dated.filter((s) => !/on sale/i.test(s.status || ''));
+  /* Only shows still to come. A stop that has already happened is not a
+     date "announced with tickets not on sale yet", and counting them made
+     the Live section advertise 23 of them running from a September that
+     was three months in the past. */
+  const todayIso = new Date().toISOString().slice(0, 10);
+  const waiting = dated.filter(
+    (s) => s.date >= todayIso && !/on sale/i.test(s.status || '')
+  );
 
   const out = [...(curatedTour?.dates ?? [])];
   const seen = new Set(out.map((d) => `${d.date}|${(d.city || '').toLowerCase()}`));

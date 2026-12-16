@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T08:37:15.926Z",
+  "generated": "2026-12-16T13:08:25.581Z",
   "artist": {
     "name": "TAEMIN",
     "hangul": "태민",
@@ -734,6 +734,12 @@
   ],
   "news": [
     {
+      "title": "Taemin Unveils Global Takeover with the 2026-27 LiMiNaL World Tour and Singapore Public Sale",
+      "outlet": "Howl.Link",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RVGxjdnNSSmp4a2RJUXZldVgwb2U5c1o5TDZDNUMyLV9aX0FYWG1IVEY1LVIyMUw2Rzhz?oc=5"
+    },
+    {
       "title": "Taemin Los Angeles tickets on sale at Crypto.com Arena",
       "outlet": "TicketNews",
       "date": "2026-12-14",
@@ -848,6 +854,12 @@
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNejNLaFg5bkVjTDgwbGRSU0pyaDg4Q0JFVFRkR0R0TE1wdEZMOGZnTDlMWHdLRHZZVklMb1pQX2VkYm5FUjk1b2JCbUdlN25vSXFoMFJpb003bFhNbFF4Yk1MVGUySm1paldXM3JyNy1HbXNqaG5qMTk3RnprcXpLQjdLMUJsMDBmUUp3T0ZEVjVnMzVPdXk3ejBJNEN5QVQzbHBhZ001TGVxVGE2OGlCTkxuOGJHOFI1Q3JxRmhfVFlQMHZXaGhsWGVrOWZVUVFqVzBpejZhTjFyUGhyWHZ0OHRn?oc=5"
     },
     {
+      "title": "Sharon Cuneta fangirls over Heart Evangelista's interaction with SHINee's Taemin",
+      "outlet": "GMA Network",
+      "date": "2026-10-11",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObk1ERDlKZFIxVEUzVTNUTmlpZkF4NHhfbEZPNHRkUFFjUms1RzlBeVp3RzhlbmpLbkJjUjJwb3QzWVRhM2hPV21RcGY1d0Q5bVRTTWhmcjdZRW5VZmFWWFZBNzNBcHVSME5SUmo0WGJ5NWFuczVadkxBZ3pNSG9zX1pZZ1VodWl2NFZDVzdodHZ1MEdsUXlRaVc2SXg2aFNRWnNxTkw1bWtIbkFuOTdFTkxNOGtxMTVVb3h6aVNHOEdzVUhFRDdSa044OXB0MkZWdUFlZnh3?oc=5"
+    },
+    {
       "title": "TAEMIN in Poland for the first time. The K-pop star will perform at Atlas Arena",
       "outlet": "Atlas Arena",
       "date": "2026-10-02",
@@ -864,18 +876,6 @@
       "outlet": "GMA Network",
       "date": "2026-09-30",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOEdseURlU0dMQ1NadkFBdm9wODhuc196T0N2bFl3QzMzOUNremJsQk9wb2hqOTJ3RXJDeGpRcHJ3NlRtOWw5MHBiS1d1QThpb0gyQW9KMHBuMk94RmpDX19HVTg2YWZCNWRrWDFEMzdiTWNONHI4WFphczJlZ2NrQUtMckVwTUNjdjRxdWoyVmx5TmUwM2VRdGZFYnBGbDM2bldZOGJKYzctNnZCdzFOaFV6Q1M3Qm1vck1CLUpDbThRdDVDNkZxaWg1cXRpLVYzX1JlLW9OTQ?oc=5"
-    },
-    {
-      "title": "TAEMIN Forced to Pull Plug on Entire North American Tour Due to Visa Issues: ‘No Clear Timeline For Issuance’",
-      "outlet": "Billboard",
-      "date": "2026-09-30",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGpJNVA0X29CRTQ2azZhVXZZR2puVTVFMVdEbEFNc3lXRDRFRjFsenlOSy1hUDZvVndwSGFfMERJNEY1UnA2SFk2MG9zb1VUMWtwTGlBZWRyVV9nVm1XX25kMVpPRllZdS1QVy01Qm8xUEZxMy1QenVKUV9GdnlJckJmODZmYW9UWXhLazNFc2o2YnJYUnRsTmJJYzZGM2g2?oc=5"
-    },
-    {
-      "title": "SHINee’s Taemin postpones US tour over visa issues",
-      "outlet": "The Straits Times",
-      "date": "2026-09-29",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSXlVeE1FWmxNQjhISEVHS2lSZDNhV2xQcEQ3MEkyYUt3QUg2UlYtS3RZQjlKYktqUlI4c09OY2FkTGJ4RmVMOEJvaW1PYTFpdnVVN0UzWENXU1hNWVVjT0h2ZC03NGVVVVlmSmIwaFZBeDMzZEQ3YkhUeEFDSUdnZ0s4aF9jalY3MkNkOTVHYVJEYUZ6eU4tTGUyM2swQQ?oc=5"
     }
   ],
   "bio": {
@@ -928,7 +928,7 @@
         "country": "Singapore",
         "venue": "ARENA@EXPO",
         "note": "LiMiNaL world tour",
-        "url": "https://www.sistic.com.sg/"
+        "url": null
       },
       {
         "date": "2027-04-14",
@@ -980,8 +980,8 @@
       }
     ],
     "announced": {
-      "count": 23,
-      "from": "2026-09-18",
+      "count": 6,
+      "from": "2027-01-30",
       "to": "2027-03-27"
     }
   },
@@ -995,6 +995,12 @@
     ]
   },
   "tourNews": [
+    {
+      "title": "Taemin Unveils Global Takeover with the 2026-27 LiMiNaL World Tour and Singapore Public Sale",
+      "outlet": "Howl.Link",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RVGxjdnNSSmp4a2RJUXZldVgwb2U5c1o5TDZDNUMyLV9aX0FYWG1IVEY1LVIyMUw2Rzhz?oc=5"
+    },
     {
       "title": "Henry Lau Cancels North American Tour Over Production, Logistics Issues",
       "outlet": "TicketNews",
@@ -1024,12 +1030,6 @@
       "outlet": "TicketNews",
       "date": "2026-12-12",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcy1VZ3p0ekVsV3I4UzNldmg0QjhUcUwwRS1ydVVMSm9OMVZiUHpoTkVlV0x2NDhFQ0RmenlBcGlUSlRXeGU4dnBxeTMwU0lFak1BUlF5S3l1U2VqbVRaZGNrYWJqV011WW5veDdzWHpSSmlnaVhhbTE3aFdkc3dtZEY0M1hNeGJTSXJNRGo4Q2UzY0p6UVRqTjFTYV9NUE9fVmd0WU5lTUVpOWlPZ2dpeQ?oc=5"
-    },
-    {
-      "title": "Taemin Newark tickets on sale at Prudential Center",
-      "outlet": "TicketNews",
-      "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTnVjdUJ5SnFJNGRWeE5ZX1NJWmdtbXE1M0Yta0gwQWQ5T3VzcTJwUl9YWUdPSXFJQmZ6UWJscFBTTjd5am1XWGM1cDZoeXpXRWIydnM3Um9ybUxucTA4Sm1PdUhKTG5YNGlDWTl1bXNOUmdHVzFDMjZDVHNFRmlZaFR6VXlEeE5tbUhzMVV4Zw?oc=5"
     }
   ],
   "worldTour": {
@@ -1060,7 +1060,7 @@
             "country": "Singapore",
             "venue": "ARENA@EXPO",
             "status": "On Sale",
-            "url": "https://www.sistic.com.sg/"
+            "url": null
           },
           {
             "date": "2027-01-30",
@@ -1093,59 +1093,6 @@
             "venue": "Idea Live Arena",
             "status": "Coming Soon",
             "url": null
-          }
-        ]
-      },
-      {
-        "name": "North America",
-        "cities": [
-          {
-            "date": "2027-04-14",
-            "city": "Chicago",
-            "country": "U.S.A",
-            "venue": "Wintrust Arena",
-            "status": "On Sale",
-            "url": "https://www.ticketmaster.com/event/0700651587B4462D"
-          },
-          {
-            "date": "2027-04-16",
-            "city": "New York",
-            "country": "U.S.A",
-            "venue": "Infosys Theater at Madison Square Garden",
-            "status": "On Sale",
-            "url": "https://www.ticketmaster.com/event/3B0065827F3D1329"
-          },
-          {
-            "date": "2027-04-20",
-            "city": "Grand Prairie",
-            "country": "U.S.A",
-            "venue": "Texas Trust Credit Union Theatre",
-            "status": "On Sale",
-            "url": "https://www.axs.com/events/1575411/taemin-tickets"
-          },
-          {
-            "date": "2027-04-23",
-            "city": "Las Vegas",
-            "country": "U.S.A",
-            "venue": "Dolby Live at Park MGM",
-            "status": "On Sale",
-            "url": "https://www.ticketmaster.com/event/2E006583D5075C9C"
-          },
-          {
-            "date": "2027-04-24",
-            "city": "Los Angeles",
-            "country": "U.S.A",
-            "venue": "Shrine Auditorium",
-            "status": "On Sale",
-            "url": "https://www.axs.com/events/1726761/taemin-tickets"
-          },
-          {
-            "date": "2027-04-26",
-            "city": "San Francisco",
-            "country": "U.S.A",
-            "venue": "The Theater at Bill Graham Civic Auditorium",
-            "status": "On Sale",
-            "url": "https://www.ticketmaster.com/event/1C0065780ECCE4E3"
           }
         ]
       },
@@ -1238,6 +1185,14 @@
             "url": null
           },
           {
+            "date": "2026-11-27",
+            "city": "Istanbul",
+            "country": "Turkey",
+            "venue": "Ulker Sports Arena",
+            "status": "Sold Out",
+            "url": null
+          },
+          {
             "date": "2026-11-29",
             "city": "Łódź",
             "country": "Poland",
@@ -1246,10 +1201,39 @@
             "url": null
           },
           {
+            "date": "2026-12-01",
+            "city": "Helsinki",
+            "country": "Finland",
+            "venue": "Helsinki Ice Hall",
+            "status": "Sold Out",
+            "url": null
+          },
+          {
             "date": "2026-12-03",
             "city": "Madrid",
             "country": "Spain",
             "venue": "Palacio Vistalegre",
+            "status": "Sold Out",
+            "url": null
+          }
+        ]
+      },
+      {
+        "name": "Central Asia",
+        "cities": [
+          {
+            "date": "2026-12-06",
+            "city": "Almaty",
+            "country": "Kazakhstan",
+            "venue": "Almaty Arena",
+            "status": "Sold Out",
+            "url": null
+          },
+          {
+            "date": "2026-12-09",
+            "city": "Tbilisi",
+            "country": "Georgia",
+            "venue": "Palas of Sports",
             "status": "Sold Out",
             "url": null
           }
@@ -1277,39 +1261,55 @@
         ]
       },
       {
-        "name": "More",
+        "name": "North America",
         "cities": [
           {
-            "date": "2026-11-27",
-            "city": "Istanbul",
-            "country": "Turkey",
-            "venue": "Ulker Sports Arena",
-            "status": "Sold Out",
-            "url": null
+            "date": "2027-04-14",
+            "city": "Chicago",
+            "country": "U.S.A",
+            "venue": "Wintrust Arena",
+            "status": "On Sale",
+            "url": "https://www.ticketmaster.com/event/0700651587B4462D"
           },
           {
-            "date": "2026-12-01",
-            "city": "Helsinki",
-            "country": "Finland",
-            "venue": "Helsinki Ice Hall",
-            "status": "Sold Out",
-            "url": null
+            "date": "2027-04-16",
+            "city": "New York",
+            "country": "U.S.A",
+            "venue": "Infosys Theater at Madison Square Garden",
+            "status": "On Sale",
+            "url": "https://www.ticketmaster.com/event/3B0065827F3D1329"
           },
           {
-            "date": "2026-12-06",
-            "city": "Almaty",
-            "country": "Kazakhstan",
-            "venue": "Almaty Arena",
-            "status": "Sold Out",
-            "url": null
+            "date": "2027-04-20",
+            "city": "Grand Prairie",
+            "country": "U.S.A",
+            "venue": "Texas Trust Credit Union Theatre",
+            "status": "On Sale",
+            "url": "https://www.axs.com/events/1575411/taemin-tickets"
           },
           {
-            "date": "2026-12-09",
-            "city": "Tbilisi",
-            "country": "Georgia",
-            "venue": "Palas of Sports",
-            "status": "Sold Out",
-            "url": null
+            "date": "2027-04-23",
+            "city": "Las Vegas",
+            "country": "U.S.A",
+            "venue": "Dolby Live at Park MGM",
+            "status": "On Sale",
+            "url": "https://www.ticketmaster.com/event/2E006583D5075C9C"
+          },
+          {
+            "date": "2027-04-24",
+            "city": "Los Angeles",
+            "country": "U.S.A",
+            "venue": "Shrine Auditorium",
+            "status": "On Sale",
+            "url": "https://www.axs.com/events/1726761/taemin-tickets"
+          },
+          {
+            "date": "2027-04-26",
+            "city": "San Francisco",
+            "country": "U.S.A",
+            "venue": "The Theater at Bill Graham Civic Auditorium",
+            "status": "On Sale",
+            "url": "https://www.ticketmaster.com/event/1C0065780ECCE4E3"
           }
         ]
       }

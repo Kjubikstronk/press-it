@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T22:02:33.289Z",
+  "generated": "2026-12-19T05:17:47.953Z",
   "artist": {
     "name": "TAEMIN",
     "hangul": "태민",
@@ -11,7 +11,7 @@
     "yearsSinceDebut": 18,
     "yearsSinceSoloDebut": 12,
     "releaseCount": 31,
-    "albumCount": 6
+    "albumCount": 7
   },
   "latest": {
     "id": "itunes-6804629429",
@@ -24,8 +24,6 @@
     "copyright": "℗ 2026 Galaxy Corporation Co., Ltd., under license to YG PLUS",
     "genre": "Dance",
     "via": "apple",
-    "recordType": "album",
-    "deezerUrl": "https://www.deezer.com/album/1061448352",
     "kind": "Album",
     "year": "2026"
   },
@@ -41,8 +39,6 @@
       "copyright": "℗ 2026 Galaxy Corporation Co., Ltd., under license to YG PLUS",
       "genre": "Dance",
       "via": "apple",
-      "recordType": "album",
-      "deezerUrl": "https://www.deezer.com/album/1061448352",
       "kind": "Album",
       "year": "2026"
     },
@@ -57,8 +53,6 @@
       "copyright": "℗ 2026 The Yoo Group",
       "genre": "K-Pop",
       "via": "apple",
-      "recordType": "single",
-      "deezerUrl": "https://www.deezer.com/album/983239781",
       "kind": "Single",
       "year": "2026"
     },
@@ -73,8 +67,6 @@
       "copyright": "℗ 2026 The Yoo Group/Music By Quantum Mirror Publishing",
       "genre": "Pop",
       "via": "apple",
-      "recordType": "single",
-      "deezerUrl": "https://www.deezer.com/album/944447241",
       "kind": "Single",
       "year": "2026"
     },
@@ -89,8 +81,6 @@
       "copyright": "℗ 2025 BIGPLANETMADE, under license to YG PLUS",
       "genre": "K-Pop",
       "via": "apple",
-      "recordType": "single",
-      "deezerUrl": "https://www.deezer.com/album/818501431",
       "kind": "Single",
       "year": "2025"
     },
@@ -132,9 +122,7 @@
       "copyright": "℗ 2024 BIGPLANETMADE, under license to YG PLUS",
       "genre": "K-Pop",
       "via": "apple",
-      "recordType": "ep",
-      "deezerUrl": "https://www.deezer.com/album/685962421",
-      "kind": "EP",
+      "kind": "Album",
       "year": "2024"
     },
     {
@@ -148,8 +136,6 @@
       "copyright": "℗ 2023 MUSIC&NEW",
       "genre": "Soundtrack",
       "via": "apple",
-      "recordType": "single",
-      "deezerUrl": "https://www.deezer.com/album/515783222",
       "kind": "OST",
       "year": "2023"
     },
@@ -164,8 +150,6 @@
       "copyright": "℗ 2023 SM Entertainment",
       "genre": "K-Pop",
       "via": "apple",
-      "recordType": "ep",
-      "deezerUrl": "https://www.deezer.com/album/504203441",
       "kind": "EP",
       "year": "2023"
     },
@@ -180,8 +164,6 @@
       "copyright": "℗ 2021 SM Entertainment",
       "genre": "K-Pop",
       "via": "apple",
-      "recordType": "ep",
-      "deezerUrl": "https://www.deezer.com/album/229620062",
       "kind": "EP",
       "year": "2021"
     },
@@ -196,8 +178,6 @@
       "copyright": "℗ 2021 STONE MUSIC",
       "genre": "Soundtrack",
       "via": "apple",
-      "recordType": "single",
-      "deezerUrl": "https://www.deezer.com/album/317521287",
       "kind": "OST",
       "year": "2021"
     },
@@ -212,8 +192,6 @@
       "copyright": "℗ 2020 SM Entertainment",
       "genre": "K-Pop",
       "via": "apple",
-      "recordType": "album",
-      "deezerUrl": "https://www.deezer.com/album/184008632",
       "kind": "Album",
       "year": "2020"
     },
@@ -228,8 +206,6 @@
       "copyright": "℗ 2020 SM Entertainment, ScreaM Records",
       "genre": "Electronica",
       "via": "apple",
-      "recordType": "single",
-      "deezerUrl": "https://www.deezer.com/album/176157212",
       "kind": "Remix",
       "year": "2020"
     },
@@ -244,8 +220,6 @@
       "copyright": "℗ 2020 SM Entertainment",
       "genre": "K-Pop",
       "via": "apple",
-      "recordType": "album",
-      "deezerUrl": "https://www.deezer.com/album/171758622",
       "kind": "Album",
       "year": "2020"
     },
@@ -260,8 +234,6 @@
       "copyright": "℗ 2020 SM Entertainment",
       "genre": "K-Pop",
       "via": "apple",
-      "recordType": "single",
-      "deezerUrl": "https://www.deezer.com/album/164984582",
       "kind": "Single",
       "year": "2020"
     },
@@ -276,8 +248,6 @@
       "copyright": "An EMI Records release; ℗ 2019 UNIVERSAL MUSIC LLC",
       "genre": "J-Pop",
       "via": "apple",
-      "recordType": "ep",
-      "deezerUrl": "https://www.deezer.com/album/104548082",
       "kind": "EP",
       "year": "2019"
     },
@@ -292,8 +262,6 @@
       "copyright": "℗ 2019 SM Entertainment",
       "genre": "K-Pop",
       "via": "apple",
-      "recordType": "album",
-      "deezerUrl": "https://www.deezer.com/album/106677422",
       "kind": "EP",
       "year": "2019"
     },
@@ -308,8 +276,6 @@
       "copyright": "An EMI Records release; ℗ 2018 UNIVERSAL MUSIC LLC",
       "genre": "J-Pop",
       "via": "apple",
-      "recordType": "album",
-      "deezerUrl": "https://www.deezer.com/album/77224412",
       "kind": "Album",
       "year": "2018"
     },
@@ -324,8 +290,6 @@
       "copyright": "An EMI Records release; ℗ 2018 UNIVERSAL MUSIC LLC",
       "genre": "J-Pop",
       "via": "apple",
-      "recordType": "single",
-      "deezerUrl": "https://www.deezer.com/album/75265842",
       "kind": "Single",
       "year": "2018"
     },
@@ -340,8 +304,6 @@
       "copyright": "An EMI Records release; ℗ 2018 UNIVERSAL MUSIC LLC",
       "genre": "J-Pop",
       "via": "apple",
-      "recordType": "single",
-      "deezerUrl": "https://www.deezer.com/album/73715372",
       "kind": "Single",
       "year": "2018"
     },
@@ -356,8 +318,6 @@
       "copyright": "℗ 2017 SM Entertainment",
       "genre": "K-Pop",
       "via": "apple",
-      "recordType": "ep",
-      "deezerUrl": "https://www.deezer.com/album/106767482",
       "kind": "EP",
       "year": "2017"
     },
@@ -372,8 +332,6 @@
       "copyright": "℗ 2017 SM Entertainment",
       "genre": "K-Pop",
       "via": "apple",
-      "recordType": "single",
-      "deezerUrl": "https://www.deezer.com/album/106709302",
       "kind": "Single",
       "year": "2017"
     },
@@ -388,8 +346,6 @@
       "copyright": "℗ 2017 SM Entertainment",
       "genre": "K-Pop",
       "via": "apple",
-      "recordType": "album",
-      "deezerUrl": "https://www.deezer.com/album/106766952",
       "kind": "Album",
       "year": "2017"
     },
@@ -404,8 +360,6 @@
       "copyright": "℗ 2017 EMI Records, a division of UNIVERSAL MUSIC LLC.",
       "genre": "J-Pop",
       "via": "apple",
-      "recordType": "ep",
-      "deezerUrl": "https://www.deezer.com/album/43676111",
       "kind": "EP",
       "year": "2017"
     },
@@ -420,8 +374,6 @@
       "copyright": "℗ 2016 SM Entertainment",
       "genre": "K-Pop",
       "via": "apple",
-      "recordType": "single",
-      "deezerUrl": "https://www.deezer.com/album/106878582",
       "kind": "Single",
       "year": "2016"
     },
@@ -436,8 +388,6 @@
       "copyright": "℗ 2016 EMI Records, a division of UNIVERSAL MUSIC LLC.",
       "genre": "J-Pop",
       "via": "apple",
-      "recordType": "ep",
-      "deezerUrl": "https://www.deezer.com/album/13664536",
       "kind": "EP",
       "year": "2016"
     },
@@ -465,8 +415,6 @@
       "copyright": "℗ 2016 SM Entertainment",
       "genre": "K-Pop",
       "via": "apple",
-      "recordType": "album",
-      "deezerUrl": "https://www.deezer.com/album/106777042",
       "kind": "Album",
       "year": "2016"
     },
@@ -495,8 +443,6 @@
       "copyright": "℗ 2014 SM Entertainment",
       "genre": "Pop",
       "via": "apple",
-      "recordType": "ep",
-      "deezerUrl": "https://www.deezer.com/album/106881052",
       "kind": "EP",
       "year": "2014"
     },
@@ -1012,6 +958,12 @@
   },
   "tourNews": [
     {
+      "title": "Taemin Postpones North American Tour as U.S. Visa Delays Hit Production Crew",
+      "outlet": "TicketNews",
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcy1VZ3p0ekVsV3I4UzNldmg0QjhUcUwwRS1ydVVMSm9OMVZiUHpoTkVlV0x2NDhFQ0RmenlBcGlUSlRXeGU4dnBxeTMwU0lFak1BUlF5S3l1U2VqbVRaZGNrYWJqV011WW5veDdzWHpSSmlnaVhhbTE3aFdkc3dtZEY0M1hNeGJTSXJNRGo4Q2UzY0p6UVRqTjFTYV9NUE9fVmd0WU5lTUVpOWlPZ2dpeQ?oc=5"
+    },
+    {
       "title": "Henry Lau Cancels North American Tour Over Production, Logistics Issues",
       "outlet": "TicketNews",
       "date": "2026-12-17",
@@ -1040,12 +992,6 @@
       "outlet": "TicketNews",
       "date": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVThhZ056OU5LV2o3VDlVRXE3OG1OMnBtZW14aTlQVl9tRG83MW52cUVZRy14RHBXY0JFbEdoOWNMWk44WUhpamZpSjNXY0NBTFpUcXM2R2lGRWhEMExZQUhVbzB2czZJSVA2Y210emMwRUtHN25CVFFVb3hNYzNhR2E5OXBzWmVN?oc=5"
-    },
-    {
-      "title": "Taemin Postpones North American Tour as U.S. Visa Delays Hit Production Crew",
-      "outlet": "TicketNews",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcy1VZ3p0ekVsV3I4UzNldmg0QjhUcUwwRS1ydVVMSm9OMVZiUHpoTkVlV0x2NDhFQ0RmenlBcGlUSlRXeGU4dnBxeTMwU0lFak1BUlF5S3l1U2VqbVRaZGNrYWJqV011WW5veDdzWHpSSmlnaVhhbTE3aFdkc3dtZEY0M1hNeGJTSXJNRGo4Q2UzY0p6UVRqTjFTYV9NUE9fVmd0WU5lTUVpOWlPZ2dpeQ?oc=5"
     }
   ],
   "worldTour": {
@@ -1563,8 +1509,6 @@
       "copyright": "℗ 2016 SM Entertainment",
       "genre": "K-Pop",
       "via": "apple",
-      "recordType": "album",
-      "deezerUrl": "https://www.deezer.com/album/106777042",
       "kind": "Album",
       "year": "2016"
     }
